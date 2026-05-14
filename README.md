@@ -41,13 +41,9 @@ Make sure you have the following installed:
 
 ### Installation
 
-```bash
-# Clone the repository
-git clone https://github.com/your-username/StyleBee.git
 
-# Open project folder
-cd StyleBee
-```
+# Clone the repository
+
 
 1. Open the project in Android Studio  
 2. Connect Firebase to the project  
@@ -74,18 +70,3 @@ cd StyleBee
 
 ---
 
-## 📸 Screenshots
-
-_Add your app screenshots here._
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome! Feel free to fork this repository and submit a pull request.
-
----
-
-## 📄 License
-
-This project is licensed under the MIT License.
